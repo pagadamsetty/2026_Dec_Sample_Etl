@@ -73,7 +73,7 @@ def run_pipeline():
 
     raw = extract('orders.csv')
     transformed = transform(raw)
-    load(transformed, 'customer_summary_updatedV2.csv')
+    load(transformed, 'customer_summary_updatedV3.csv')
 
 if __name__ == "__main__":
     run_pipeline()
